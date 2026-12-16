@@ -11,6 +11,8 @@ maintained in ``sdypy-EMA``; this package makes the same code available under th
 
 **Please report issues and open pull requests at** `sdypy-EMA`_.
 
+Developed at `Ladisk <https://www.ladisk.si>`_, the Laboratory for Dynamics of Machines and Structures, University of Ljubljana, Faculty of Mechanical Engineering. For research and industrial collaboration, see `Work with us <https://www.ladisk.si/?what=incfl&flnm=industry_en.php>`_; more open-source tools: `ladisk.si software <https://www.ladisk.si/?what=incfl&flnm=software.php>`_.
+
 Installing ``pyEMA`` also installs ``sdypy-EMA``. These two imports give the same code:
 
 .. code:: python

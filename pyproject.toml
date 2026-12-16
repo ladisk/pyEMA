@@ -47,6 +47,7 @@ dev = [
 
 [project.urls]
 homepage = "https://github.com/ladisk/pyEMA"
+Ladisk = "https://www.ladisk.si/?what=incfl&flnm=software.php"
 documentation = "https://pyema.readthedocs.io/en/latest/index.html"
 source = "https://github.com/sdypy/sdypy-EMA"
 issues = "https://github.com/sdypy/sdypy-EMA/issues"
